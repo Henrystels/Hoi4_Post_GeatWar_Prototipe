@@ -1,0 +1,16 @@
+set_research_slots = 3
+set_stability = 0.8
+set_war_support = 0.4
+set_politics = {
+	ruling_party = democratic
+	last_election = "1934.10.10"
+	election_frequency = 48
+	elections_allowed = yes
+}
+set_popularities = {
+	democratic = 73
+	communism = 19
+	fascism = 8
+	neutrality = 0
+}
+capital = 12

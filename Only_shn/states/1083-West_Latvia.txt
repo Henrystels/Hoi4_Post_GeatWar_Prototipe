@@ -1,0 +1,13 @@
+state = {
+	id = 1083
+	name = "West Latvia"
+	manpower = 0
+	state_category = town
+	history = {
+		owner = SHN
+		add_core_of = SHN
+		controller = SHN
+		add_claim_by = LAT
+	}
+	provinces = { 265 3255 3525 6222 6322 }
+}

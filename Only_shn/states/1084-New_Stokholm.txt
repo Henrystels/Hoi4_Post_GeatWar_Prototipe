@@ -1,0 +1,27 @@
+state = {
+	id = 1084
+	name = "New Stokholm"
+	manpower = 1062987
+	state_category = city
+	history = {
+		owner = SHN
+		add_core_of = SHN
+		buildings = {
+			infrastructure = 4
+		}
+		victory_points = { 6050 20 }
+		victory_points = { 9149 3 }
+		controller = SHN
+	}
+	provinces = {
+		161
+		3182
+		6050
+		6209
+		9149
+		11278
+	}
+	resources = {
+		steel = 6
+	}
+}

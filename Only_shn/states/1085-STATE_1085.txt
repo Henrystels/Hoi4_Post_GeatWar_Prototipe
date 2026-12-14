@@ -1,0 +1,16 @@
+state = {
+	id = 1085
+	name = "Мальмо"
+	manpower = 485736
+	state_category = town
+	history = {
+		owner = SHN
+		add_core_of = SHN
+		buildings = {
+			infrastructure = 3
+		}
+		victory_points = { 9279 5 }
+		controller = SHN
+	}
+	provinces = { 6120 9279 11376 }
+}
